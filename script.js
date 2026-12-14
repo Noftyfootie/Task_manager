@@ -168,6 +168,3 @@ function loadFromLocalStorage() {
   updateUI();
 }
 loadFromLocalStorage();
-
-console.log('I am at ife currently');
-console.log('Update');
