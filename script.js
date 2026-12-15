@@ -169,4 +169,4 @@ function loadFromLocalStorage() {
 }
 loadFromLocalStorage();
 console.log('My network is very bad');
-console.log('');
+console.log('still');
