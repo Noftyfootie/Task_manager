@@ -168,5 +168,3 @@ function loadFromLocalStorage() {
   updateUI();
 }
 loadFromLocalStorage();
-console.log('My network is very bad');
-console.log('still');
