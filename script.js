@@ -168,4 +168,4 @@ function loadFromLocalStorage() {
   updateUI();
 }
 loadFromLocalStorage();
-console.log('What are');
+console.log('What are you');
