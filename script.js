@@ -169,4 +169,4 @@ function loadFromLocalStorage() {
 }
 loadFromLocalStorage();
 console.log('What is going');
-console.log('what is ');
+console.log('what is');
