@@ -168,5 +168,3 @@ function loadFromLocalStorage() {
   updateUI();
 }
 loadFromLocalStorage();
-console.log('Today');
-console.log('');
