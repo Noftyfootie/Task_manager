@@ -169,4 +169,4 @@ function loadFromLocalStorage() {
 }
 loadFromLocalStorage();
 console.log('28 is what');
-console.log('what is the');
+console.log('what is the name');
