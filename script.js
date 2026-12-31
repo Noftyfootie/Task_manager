@@ -168,5 +168,3 @@ function loadFromLocalStorage() {
   updateUI();
 }
 loadFromLocalStorage();
-console.log('28 is what');
-console.log('what is the name');
